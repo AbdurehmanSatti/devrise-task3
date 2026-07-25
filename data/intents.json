@@ -1,0 +1,59 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "is anyone there"],
+      "responses": ["Hello! Welcome to TechNest support. How can I help you today?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you later", "exit", "quit"],
+      "responses": ["Thanks for visiting TechNest! Have a great day.", "Goodbye! Feel free to come back anytime."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "that helped", "appreciate it"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+    {
+      "tag": "store_hours",
+      "patterns": ["what time do you open", "store hours", "when do you close", "are you open now"],
+      "responses": ["TechNest is open Monday to Saturday, 9 AM to 9 PM."]
+    },
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "track my order", "order status", "has my order shipped"],
+      "responses": ["You can track your order using the tracking link sent to your email after checkout."]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["can I return this", "refund policy", "how do returns work", "I want a refund"],
+      "responses": ["We offer a 30-day return policy on all unused items with the original receipt."]
+    },
+    {
+      "tag": "shipping_info",
+      "patterns": ["shipping cost", "how long does delivery take", "do you ship internationally"],
+      "responses": ["Standard shipping takes 3-5 business days and costs $5. Free shipping on orders over $50."]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["what payment methods", "can I pay with credit card", "do you accept cash"],
+      "responses": ["We accept credit/debit cards, PayPal, and cash on delivery."]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": ["is this in stock", "do you sell laptops", "do you have headphones"],
+      "responses": ["Please check the product page for real-time stock availability, or let me know the exact item you're looking for."]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["my item is broken", "bad experience", "I am not happy", "this is defective"],
+      "responses": ["I'm really sorry to hear that. Please share your order number so we can resolve this quickly."]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["I'm not sure I understood that. Could you rephrase, or ask about orders, returns, shipping, or store hours?"]
+    }
+  ]
+}
